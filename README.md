@@ -11,7 +11,7 @@
 
 🔴 **लाइव, सर्च करने लायक डैशबोर्ड:** `https://OWNER.github.io/REPO/` (GitHub Pages में `docs/` फोल्डर से enable करें)
 
-> 🕒 **आखिरी अपडेट:** 2026-12-01T09:40:09.535313+00:00
+> 🕒 **आखिरी अपडेट:** 2026-12-02T16:31:31.594080+00:00
 
 ## नई API कैसे जोड़ें?
 
@@ -53,7 +53,7 @@
 | [JSONPlaceholder](https://jsonplaceholder.typicode.com) | टेस्टिंग और UI बनाने के लिए डमी पोस्ट, यूज़र्स और कमेंट्स। | None | ✅ | ✅ | 🟢 100.0% Up |
 | [DummyJSON](https://dummyjson.com) | ई-कॉमर्स प्रोडक्ट्स, कार्ट और यूज़र डेटा का डमी मॉक। | None | ✅ | ✅ | 🟢 100.0% Up |
 | [IPify](https://www.ipify.org) | यूज़र का पब्लिक IP एड्रेस पता करना। | None | ✅ | ✅ | 🟢 100.0% Up |
-| [Open-Meteo Weather API](https://open-meteo.com) | बिना किसी API Key के सटीक मौसम और तापमान डेटा। | None | ✅ | ✅ | 🔴 90.0% Down |
+| [Open-Meteo Weather API](https://open-meteo.com) | बिना किसी API Key के सटीक मौसम और तापमान डेटा। | None | ✅ | ✅ | 🟢 90.0% Up |
 | [Shields.io Badges](https://shields.io) | डायनामिक बैज और स्टेटस इमेज जनरेट करना (README badges आदि के लिए)। | None | ✅ | ✅ | 🟢 100.0% Up |
 | [REST Countries](https://restcountries.com) | दुनिया के देशों की मुद्रा, राजधानी, झंडा और जनसंख्या डेटा। | None | ✅ | ✅ | 🟢 100.0% Up |
 | [CoinGecko Simple Price API](https://www.coingecko.com/api) | लाइव क्रिप्टोकरेंसी और फॉरेक्स रेट्स (INR सहित)। | None (Free Demo Tier) | ✅ | ✅ | 🟢 100.0% Up |
@@ -76,7 +76,7 @@
 |---|---|---|---|---|---|
 | [India Post Pincode API](https://api.postalpincode.in) | भारत के किसी भी पिनकोड या डाकघर का विवरण खोजें। | None | ✅ | ✅ | 🟢 96.7% Up |
 | [Indian Railway Train Route / Live Status](https://erail.in) ⓘ | ट्रेन शेड्यूल और स्टेशन कोड की जानकारी (unofficial open mirror)। | None / API Key (mirror dependent) | ✅ | ❌ | 🟢 100.0% Up |
-| [eCourts Public Case Status](https://ecourts.gov.in) ⓘ | ज़िला और उच्च न्यायालयों के केस स्टेटस व कॉज़ लिस्ट का ओपन डेटा। | None / Scraping Endpoints | ✅ | ❌ | 🟢 96.7% Up |
+| [eCourts Public Case Status](https://ecourts.gov.in) ⓘ | ज़िला और उच्च न्यायालयों के केस स्टेटस व कॉज़ लिस्ट का ओपन डेटा। | None / Scraping Endpoints | ✅ | ❌ | 🟢 100.0% Up |
 | [ISRO Spacecraft / Launchers API](https://isro.vercel.app/api/spacecrafts) | इसरो के सभी सैटेलाइट और रॉकेट लॉन्च का पब्लिक डेटा। | None | ✅ | ✅ | 🟢 100.0% Up |
 | [IFSC Code Lookup (Razorpay)](https://ifsc.razorpay.com) | बैंक की IFSC कोड डिटेल्स (ब्रांच, बैंक नाम, पता) निकालें। | None | ✅ | ✅ | 🟢 100.0% Up |
 | [WAQI Air Quality Index API](https://aqicn.org/api) | भारत के शहरों सहित दुनिया भर का लाइव एयर क्वालिटी इंडेक्स (AQI)। | API Key (Free, instant) | ✅ | ✅ | 🟢 100.0% Up |
@@ -96,7 +96,7 @@
 |---|---|---|---|---|---|
 | [NewsAPI.org](https://newsapi.org) | दुनिया भर (भारत सहित) के 80,000+ न्यूज़ सोर्सेज़ से हेडलाइन्स। | API Key (Free tier — dev use) | ✅ | ✅ | 🟡 100.0% Key Reqd |
 | [TMDB (The Movie Database)](https://www.themoviedb.org/documentation/api) | फिल्मों, TV शोज़ और कलाकारों का विशाल, फ्री डेटाबेस। | API Key (Free) | ✅ | ✅ | 🟡 100.0% Key Reqd |
-| [NASA APOD (Astronomy Picture of the Day)](https://api.nasa.gov) | नासा की रोज़ाना खगोलीय तस्वीर, विवरण के साथ। | API Key (DEMO_KEY से बिना साइन-अप टेस्ट कर सकते हैं) | ✅ | ✅ | 🟢 26.7% Up |
+| [NASA APOD (Astronomy Picture of the Day)](https://api.nasa.gov) | नासा की रोज़ाना खगोलीय तस्वीर, विवरण के साथ। | API Key (DEMO_KEY से बिना साइन-अप टेस्ट कर सकते हैं) | ✅ | ✅ | 🔴 26.7% Down |
 | [Chuck Norris Jokes API](https://api.chucknorris.io) | रैंडम Chuck Norris जोक्स — कैटेगरी फिल्टर के साथ। | None | ✅ | ✅ | 🟢 100.0% Up |
 | [TVMaze API](https://www.tvmaze.com/api) | TV शोज़, एपिसोड्स, कास्ट और शेड्यूल का ओपन डेटा। | None | ✅ | ✅ | 🟢 100.0% Up |
 
