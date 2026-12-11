@@ -1,0 +1,10 @@
+- name: "FairValid"
+  description: "Verify supplied email addresses and bulk lists with separate valid, invalid, catch-all and unknown outcomes."
+  url: "https://fairvalid.com/help/api"
+  test_endpoint: "https://fairvalid.com/api/v1/balance"
+  category: "Email & Data Validation"
+  auth: "Bearer API Key"
+  https: true
+  cors: false
+  rate_limit: "Key-based account limits"
+  note: "FairValid account required; eligible accounts receive 300 shared free credits monthly, with paid top-ups available. The read-only balance probe returns 401 without a scoped key; no secret is published."
