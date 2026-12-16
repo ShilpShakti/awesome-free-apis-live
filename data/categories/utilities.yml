@@ -207,3 +207,14 @@
   https: true
   cors: true
   rate_limit: "Open (fair use)"
+
+- name: "TronixRent Resource Quotes"
+  description: "TRON पर एनर्जी और बैंडविड्थ के पैकेज की उपलब्धता और किराए का ताज़ा अनुमान देखें।"
+  url: "https://tronix.rent/tron-energy-api"
+  test_endpoint: "https://tronix.rent/v1/dashboard"
+  category: "Developer Utilities & Mock Data"
+  auth: "None"
+  https: true
+  cors: false
+  rate_limit: "Not published"
+  note: "भाव देखना मुफ़्त है। किराए पर संसाधन लेना अलग सशुल्क सेवा है।"
