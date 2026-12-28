@@ -79,3 +79,13 @@
   https: true
   cors: true
   rate_limit: "Key based"
+
+- name: "Leadsets"
+  description: "B2B people and company search, contact enrichment, email verification, and website scraping API and remote MCP server (1,000 free enrichments + 100 free search records, no card)."
+  url: "https://www.leadsets.ai/docs/mcp"
+  test_endpoint: "https://mcp.leadsets.ai"
+  category: "AI / ML"
+  auth: "API Key (Free tier)"
+  https: true
+  cors: true
+  rate_limit: "Key based (free tier: 1,000 enrichments + 100 search records)"
