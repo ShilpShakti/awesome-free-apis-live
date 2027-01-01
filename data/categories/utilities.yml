@@ -207,3 +207,14 @@
   https: true
   cors: true
   rate_limit: "Open (fair use)"
+
+- name: "Bitpont Swap Coverage"
+  description: "हर नेटवर्क पर उपलब्ध टोकन और स्वैप जोड़ों की संख्या दिखाता है।"
+  url: "https://www.bitpont.com/swap/"
+  test_endpoint: "https://www.bitpont.com/api/v1/agent/discovery/swap-coverage"
+  category: "Developer Utilities & Mock Data"
+  auth: "None"
+  https: true
+  cors: true
+  rate_limit: "30 request units/minute per IP, shared limits apply"
+  note: "Coverage data only. Request a separate quote for current prices and fees."
