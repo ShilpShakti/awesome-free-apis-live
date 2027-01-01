@@ -207,3 +207,14 @@
   https: true
   cors: true
   rate_limit: "Open (fair use)"
+
+- name: "The Jobs API"
+  description: "अलग-अलग देशों में शहर और पद के हिसाब से नौकरियाँ खोजें और जॉब बोर्ड या ईमेल अलर्ट बनाएँ।"
+  url: "https://thejobsapi.com/docs"
+  test_endpoint: "https://api.thejobsapi.com/v1/demo/jobs?limit=3"
+  category: "Developer Utilities & Mock Data"
+  auth: "None (US demo only)"
+  https: true
+  cors: true
+  rate_limit: "Demo request limit not specified"
+  note: "बिना Key के रोज़ अपडेट होने वाली 500 अमेरिकी नौकरियों में से 3 देखें। सभी देशों में खोज के लिए API Key और प्लान की सीमा लागू होती है।"
