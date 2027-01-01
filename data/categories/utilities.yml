@@ -28,6 +28,17 @@
   cors: true
   rate_limit: "Open"
 
+- name: "wttr.in"
+  description: "शहर के नाम से मौजूदा तापमान और आने वाले दिनों का मौसम JSON में देखें।"
+  url: "https://github.com/chubin/wttr.in#readme"
+  test_endpoint: "https://wttr.in/Delhi?format=j1"
+  category: "Developer Utilities & Mock Data"
+  auth: "None"
+  https: true
+  cors: true
+  rate_limit: "Shared public service"
+  note: "उदाहरण में Delhi की जगह अपने शहर का नाम डालें।"
+
 - name: "Open-Meteo Weather API"
   description: "बिना किसी API Key के सटीक मौसम और तापमान डेटा।"
   url: "https://open-meteo.com"
