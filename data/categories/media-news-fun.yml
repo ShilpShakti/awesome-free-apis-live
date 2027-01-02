@@ -47,3 +47,13 @@
   https: true
   cors: true
   rate_limit: "20 req/10sec (fair use)"
+
+- name: "Mooncatcher Wire board.json"
+  description: "Free JSON feed of a ranked crypto news board, refreshed every minute, with no API key."
+  url: "https://www.mooncatcherwire.com/"
+  test_endpoint: "https://www.mooncatcherwire.com/board.json"
+  category: "Media, News & Fun"
+  auth: "None"
+  https: true
+  cors: false
+  rate_limit: "Open"
