@@ -207,3 +207,14 @@
   https: true
   cors: true
   rate_limit: "Open (fair use)"
+
+- name: "Korea Public Events API"
+  description: "दक्षिण कोरिया की सार्वजनिक संस्थाओं की इनाम/उपहार इवेंट सूची, डेडलाइन और गाइड — मुफ्त JSON API, बिना API Key।"
+  url: "https://maldives7700-commits.github.io/"
+  test_endpoint: "https://maldives7700-commits.github.io/api/v1/index.json"
+  category: "Developer Utilities & Mock Data"
+  auth: "None"
+  https: true
+  cors: true
+  rate_limit: "Open (static JSON, fair use)"
+  note: "Static JSON on GitHub Pages, refreshed daily (KST); 9 GET endpoints under /api/v1/, OpenAPI 3.1 at /openapi.json."
